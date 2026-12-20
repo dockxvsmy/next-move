@@ -1,0 +1,21 @@
+name: Game checks
+on: [push, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    strategy:
+      fail-fast: false
+      matrix:
+        browser: [chromium, firefox, webkit]
+    steps:
+      - uses: actions/checkout@v4
+      - run: node test.cjs
+      - run: |
+          pip install playwright
+          python -m playwright install --with-deps ${{ matrix.browser }}
+      - run: |
+          python -m http.server 8051 --bind 127.0.0.1 &
+          BROWSER=${{ matrix.browser }} python browser_test.py
