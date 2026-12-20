@@ -6,7 +6,7 @@ const xp=()=>log.reduce((s,h)=>s+h.xp,0),done=id=>log.some(h=>h.id===id)
 function updateStats(){$('stats').innerHTML=`${xp()} XP · ${streak(log,day())}d ↗`;$('stats').setAttribute('aria-label','Progress and badges, '+xp()+' XP')}
 function show(html,v){view=v;updateStats();$('app').innerHTML=html;$('app').focus();window.scrollTo(0,0)}
 const back='<button class="back" onclick="home()">← Mission hub</button>'
-const tones={P:'#6acaff',B:'#b5f559',C:'#c29cff',M:'#ffbb79'},symbols={P:'⚛',C:'H₂',B:'✧',M:'∫'}
+const tones={P:'#ffe72d',B:'#fff6df',C:'#ff888d',M:'#ffbb79'},symbols={P:'⚛',C:'H₂',B:'✧',M:'∫'}
 function landscape(){
  let paths=''
  for(let j=0;j<24;j++){
@@ -14,8 +14,8 @@ function landscape(){
  for(let x=0;x<=700;x+=5){
  const y=214+j*5+Math.sin(x/54+j/8)*21-(110*Math.exp(-(((x-500+j*3)/84)**2))+52*Math.exp(-(((x-220-j*3)/62)**2)))*(1-j/30)
  d+=(x?'L':'M')+x+' '+y.toFixed(1)}
- paths+=`<path d="${d}V340H0Z" fill="#092762" stroke="#43aeff" stroke-width="1.3"/>`}
- return `<svg aria-hidden="true" viewBox="0 0 700 330"><defs><pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="5" cy="5" r="1" fill="#97dfff"/></pattern></defs><path fill="url(#dots)" d="M0 0H700V330H0Z"/><circle cx="483" cy="145" r="91" fill="#baff42"/><circle cx="483" cy="145" r="105" fill="none" stroke="#ceff99" opacity=".5"/>${paths}<path d="M329 330Q560 248 382 233T476 131" fill="none" stroke="#c2ff47" stroke-width="4" stroke-dasharray="9 6"/><circle cx="476" cy="131" r="9" stroke="white" stroke-width="4" fill="#063dab"/></svg>`
+ paths+=`<path d="${d}V340H0Z" fill="#520511" stroke="#ff535b" stroke-width="1.3"/>`}
+ return `<svg aria-hidden="true" viewBox="0 0 700 330"><defs><pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="5" cy="5" r="1" fill="#ffe4cb"/></pattern></defs><path fill="url(#dots)" d="M0 0H700V330H0Z"/><circle cx="483" cy="145" r="91" fill="#ffed17"/><circle cx="483" cy="145" r="105" fill="none" stroke="#fff59a" opacity=".5"/>${paths}<path d="M329 330Q560 248 382 233T476 131" fill="none" stroke="#ffeb23" stroke-width="4" stroke-dasharray="9 6"/><circle cx="476" cy="131" r="9" stroke="white" stroke-width="4" fill="#a0000b"/></svg>`
 }
 function cleared(id){return log.some(h=>h.id===id&&h.daily===today)}
 function home(){
@@ -87,7 +87,7 @@ function finish(yes){
 function simulate(){
  let j=+$('slider').value,n=m.answers[j],limit=+m.rule.slice(3),max=Math.max(limit,...m.answers)*1.1
  $('slider').setAttribute('aria-valuetext',m.xs[j])
- $('sim').innerHTML=`<p>${fill(m.story,j)}</p><svg viewBox="0 0 320 32" aria-hidden="true"><rect y="7" width="320" height="18" fill="#223657"/><rect y="7" width="${320*n/max}" height="18" fill="${meets(m,j)?'#c2ff47':'#ffb351'}"/><path stroke="white" stroke-width="3" d="M${320*limit/max} 0v32"/></svg>${fill(m.working,j)} ≈ ${n} ${m.unit}<br>${meets(m,j)?'Proceed':'Change plan'} · White line = ${m.rule.slice(0,3)} ${limit} ${m.unit}`
+ $('sim').innerHTML=`<p>${fill(m.story,j)}</p><svg viewBox="0 0 320 32" aria-hidden="true"><rect y="7" width="320" height="18" fill="#403439"/><rect y="7" width="${320*n/max}" height="18" fill="${meets(m,j)?'#ffeb23':'#ffb351'}"/><path stroke="white" stroke-width="3" d="M${320*limit/max} 0v32"/></svg>${fill(m.working,j)} ≈ ${n} ${m.unit}<br>${meets(m,j)?'Proceed':'Change plan'} · White line = ${m.rule.slice(0,3)} ${limit} ${m.unit}`
 }
 function profile(){
  const dates=new Set(log.map(h=>h.day))
