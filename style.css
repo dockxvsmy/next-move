@@ -20,7 +20,6 @@ label{display:block;min-width:0}select,input{width:100%;margin:6px 0 12px}input[
 @media(prefers-reduced-motion:reduce){button{transition:none}}.hero h1{text-shadow:0 2px 18px #160003}.tile{overflow-wrap:anywhere}
 
 .brand{display:flex;align-items:center;gap:12px;font-size:22px}
-.brand img{display:block;object-fit:contain;margin-top:-5px}
 header{border-top:4px solid #cf0817}
 nav{padding:9px 0}
 .hero{border-color:#982530}
@@ -28,5 +27,6 @@ nav{padding:9px 0}
 .tile:hover{border-color:#ffeb23}
 .tile:focus-visible{border-color:#fff}
 #stats{background:#2c1518;border-color:#903239}
-@media(max-width:600px){.brand{font-size:17px;gap:7px}.brand img{width:50px;height:50px}.hero{background:linear-gradient(115deg,#210b10,#860513 80%,#c30a19)}}
-@media(max-width:360px){.brand{font-size:15px}.brand img{width:42px;height:42px}#stats{padding:6px 8px}}
+@media(max-width:600px){.brand{font-size:17px;gap:7px}.hero{background:linear-gradient(115deg,#210b10,#860513 80%,#c30a19)}}
+@media(max-width:360px){.brand{font-size:15px}#stats{padding:6px 8px}}
+.brand i{margin-right:2px}.audience{display:flex;align-items:center;gap:12px;color:white;font-size:16px;font-weight:700;margin-bottom:16px}.audience img{object-fit:contain}
