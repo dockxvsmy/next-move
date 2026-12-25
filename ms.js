@@ -127,7 +127,7 @@ const msTerms={
 'Two decisions, one operation. Use the first result in stage two.':'Dua keputusan, satu operasi. Gunakan jawapan pertama dalam peringkat kedua.',
 'Sun after the storm':'Mentari selepas ribut','Air under pressure':'Udara bertekanan','Monsoon alert':'Amaran monsun',
 'Practice':'Latihan','Mixed':'Gabungan','Daily':'Harian','Field estimate':'Anggaran awal','Your value':'Nilai anda','Answer unit':'Unit jawapan','Use at least 3 decimal places if rounding.':'Jika membundarkan jawapan, gunakan sekurang-kurangnya 3 tempat perpuluhan.',
-'Check estimate':'Semak anggaran','Get a hint':'Lihat petunjuk','Use x for the changing value':'Gantikan x dengan nilai yang diberi','. Try ':'. Cuba ',
+'Check estimate':'Semak anggaran','Get a hint':'Lihat petunjuk','Use x for the changing value':'Gantikan x dengan nilai yang diberi','Try ':'Cuba ',
 'Estimate outside tolerance. Check your units and working.':'Anggaran di luar julat yang diterima. Semak unit dan jalan kerja anda.','Show solution':'Lihat penyelesaian','Enter this result in the matching unit to continue.':'Masukkan nilai ini dengan unit yang sepadan untuk meneruskan misi.',
 'Make the call':'Buat keputusan','Proceed':'Teruskan','Change plan':'Ubah rancangan','meets the minimum of':'memenuhi syarat minimum','meets the maximum of':'tidak melebihi had maksimum','misses the minimum of':'tidak mencapai syarat minimum','misses the maximum of':'melebihi had maksimum',
 'Plan halted. The selected option fails its requirement.':'Rancangan dihentikan kerana syarat tidak dipenuhi.','You delayed a workable option.':'Anda menangguhkan rancangan yang boleh dilaksanakan.','Try again.':'Cuba lagi.',
